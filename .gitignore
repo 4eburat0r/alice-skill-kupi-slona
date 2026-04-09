@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+*.log
+cloudflared*.log
+localhostrun*.log
+localtunnel.log

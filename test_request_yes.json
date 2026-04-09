@@ -1,0 +1,21 @@
+{
+  "meta": {
+    "locale": "ru-RU",
+    "timezone": "Europe/Moscow",
+    "client_id": "ru.yandex.searchplugin/5.80"
+  },
+  "request": {
+    "command": "ладно",
+    "original_utterance": "Ладно",
+    "type": "SimpleUtterance",
+    "payload": {}
+  },
+  "session": {
+    "new": false,
+    "message_id": 2,
+    "session_id": "test-session-id",
+    "skill_id": "test-skill-id",
+    "user_id": "test-user-id"
+  },
+  "version": "1.0"
+}
